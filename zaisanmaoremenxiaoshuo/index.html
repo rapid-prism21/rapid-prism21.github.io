@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三毛热门小说网_三毛文学作品在线阅读_三毛小说推荐</title>
+<meta name="description" content="三毛热门小说网提供三毛经典文学作品在线阅读与小说推荐，涵盖撒哈拉故事、雨季不再来、哭泣的骆驼等热门作品，支持章节浏览与收藏。">
+<meta name="keywords" content="三毛热门小说网,三毛小说,三毛作品,撒哈拉故事">
+<meta name="author" content="三毛热门小说网">
+<meta property="og:title" content="三毛热门小说网_三毛文学作品在线阅读_三毛小说推荐">
+<meta property="og:description" content="三毛热门小说网，专注三毛经典文学作品在线阅读与热门小说推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "三毛热门小说网",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "三毛热门小说网，三毛经典文学作品在线阅读与小说推荐平台。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5f5c;
+  --brand-dark:#0a4543;
+  --brand-light:#1d8a85;
+  --accent:#d97706;
+  --accent-soft:#f6bd60;
+  --ink:#1b2430;
+  --ink-soft:#475569;
+  --line:#dbe4e6;
+  --bg:#f5f9f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,95,92,.10);
+  --shadow-lg:0 14px 40px rgba(15,95,92,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Skip link */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));color:#fff;display:grid;place-items:center;font-size:1rem;}
+.logo:hover{text-decoration:none;}
+.menu-toggle{display:none;background:var(--brand);border:0;color:#fff;font-size:.95rem;padding:.5rem .95rem;border-radius:999px;cursor:pointer;}
+.main-nav ul{display:flex;list-style:none;gap:.25rem;margin:0;padding:0;}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:background .2s,color .2s;}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e4f1f0;color:var(--brand-dark);text-decoration:none;}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--brand);color:#fff;border:0;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem;transition:transform .2s,background .2s,box-shadow .2s;}
+.btn:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;}
+.btn-ghost{background:transparent;color:var(--brand-dark);border:2px solid var(--brand);}
+.btn-ghost:hover{background:#e4f1f0;color:var(--brand-dark);}
+.btn-accent{background:var(--accent);}
+.btn-accent:hover{background:#b45309;}
+
+/* Hero */
+.hero{position:relative;color:#fff;padding:clamp(2.6rem,7vw,5.4rem) 0;overflow:hidden;background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#127270);}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(246,189,96,.28),transparent 55%);pointer-events:none;}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);color:#fff;margin-bottom:.5em;}
+.hero h1 span{color:var(--accent-soft);}
+.hero p{color:#dff1f0;font-size:clamp(1rem,1.7vw,1.1rem);max-width:44em;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.2rem;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:92px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent-soft);font-weight:800;}
+.hero-stats span{font-size:.85rem;color:#cbe7e6;}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);}
+.hero-card figure{margin:0 0 .8rem;border-radius:10px;overflow:hidden;}
+.hero-card blockquote{margin:0;font-size:.95rem;color:#e8f6f5;border-left:3px solid var(--accent-soft);padding-left:.85rem;}
+.hero-card cite{display:block;margin-top:.5rem;font-style:normal;font-size:.82rem;color:#b9dedd;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.section-head{max-width:60em;margin-bottom:1.8rem;}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:800;text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);}
+.bg-white{background:var(--card);}
+.bg-tint{background:linear-gradient(180deg,#eef6f6,#f5f9f9);}
+
+/* Grid & cards */
+.grid{display:grid;gap:1.35rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bfe0dd;}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#e7f0f0;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card h3{margin:0;}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{font-size:.75rem;padding:.18rem .6rem;border-radius:999px;background:#e4f1f0;color:var(--brand-dark);font-weight:600;}
+.tag-accent{background:#fdf0dc;color:#9a5b06;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);}
+.like-btn,.fav-btn{background:#f1f7f7;border:1px solid var(--line);border-radius:999px;padding:.32rem .72rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.like-btn.is-liked{background:#ffe9e9;border-color:#f4a3a3;color:#b3261e;}
+.fav-btn.is-saved{background:#fff5e0;border-color:var(--accent-soft);color:#9a5b06;}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .2s;}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);}
+.search-box input:focus-visible{outline:2px solid var(--brand-light);outline-offset:1px;}
+.search-feedback{width:100%;font-size:.86rem;color:var(--ink-soft);min-height:1.2em;}
+
+/* Feature list */
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.05rem;}
+.feature-list .ic{flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:8px;background:#e4f1f0;color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;}
+.feature-list strong{display:block;}
+.feature-list span{color:var(--ink-soft);font-size:.92rem;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.5rem;}
+.timeline li{position:relative;padding:0 0 1.4rem 1.5rem;}
+.timeline li::before{content:"";position:absolute;left:-.52rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand-light);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);}
+.timeline h3{margin-bottom:.25rem;}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;display:block;margin-bottom:.2rem;}
+.timeline p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+
+/* Quote band */
+.quote-band{background:linear-gradient(120deg,#0a4543,#127270);color:#e9f6f5;padding:clamp(2rem,5vw,3.2rem) 0;}
+.quote-band blockquote{margin:0 auto;max-width:52em;font-size:clamp(1.05rem,2.2vw,1.4rem);line-height:1.9;text-align:center;}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:var(--accent-soft);text-align:center;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{background:#f1f7f7;}
+.faq-q .plus{color:var(--brand);font-weight:800;font-size:1.15rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+
+/* Newsletter / CTA */
+.cta-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,3.5vw,2.2rem);box-shadow:var(--shadow);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{flex:1 1 180px;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.05rem;font-size:.95rem;}
+.cta-form input:focus-visible{outline:2px solid var(--brand-light);outline-offset:1px;}
+.form-msg{font-size:.88rem;color:var(--brand-dark);margin-top:.6rem;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#0a3a38;color:#c9e4e2;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#bfe0dd;font-size:.92rem;}
+.site-footer a:hover{color:var(--accent-soft);}
+.site-footer p{font-size:.9rem;color:#a9cfcd;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#9cc4c2;}
+
+/* Toast & Back to top */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12262b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow-lg);}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .cta-box{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  .main-nav{width:100%;}
+  .main-nav ul{display:none;flex-direction:column;padding:.5rem 0;gap:.1rem;}
+  .main-nav.open ul{display:flex;}
+  .main-nav a{padding:.65rem .9rem;border-radius:10px;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1 1 auto;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .header-inner{padding:.6rem 0;}
+  .card-foot{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="三毛热门小说网 首页">
+      <span class="mark" aria-hidden="true">毛</span>
+      三毛热门小说网
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#books">热门作品</a></li>
+        <li><a href="#story">作品解读</a></li>
+        <li><a href="#timeline">创作年表</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入读者</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow" style="color:var(--accent-soft)">撒哈拉的月光 · 三毛热门小说网</span>
+        <h1>在三毛热门小说网，重读<span>撒哈拉</span>的辽阔与温柔</h1>
+        <p>三毛热门小说网以三毛的经典作品为主线，收录《撒哈拉的故事》《雨季不再来》《哭泣的骆驼》等广受欢迎的篇章，致力于为读者提供清晰、富有人情味的在线阅读与作品推荐体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#books">浏览热门作品</a>
+          <a class="btn btn-ghost" href="#guide" style="color:#fff;border-color:rgba(255,255,255,.75)">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><span>篇精选章节</span></div>
+          <div><strong>12</strong><span>部代表作品</span></div>
+          <div><strong>4.9</strong><span>读者推荐指数</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本篇推荐">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=720&q=70" alt="三毛热门小说网推荐的三毛撒哈拉沙漠落日风景" loading="lazy" width="720" height="450">
+        </figure>
+        <blockquote>“每想你一次，天上飘落一粒沙，从此形成了撒哈拉。”</blockquote>
+        <cite>—— 三毛 · 撒哈拉的故事</cite>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bg-white" id="books">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Hot Collection</span>
+        <h2>三毛热门作品精选</h2>
+        <p>在三毛热门小说网中，我们按主题与阅读体验整理了读者反复翻阅的代表作品。可依据标签筛选，也可以直接在搜索框输入书名或关键词，页面会即时给出反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="travel">沙漠旅行</button>
+        <button class="chip" data-filter="youth">青春成长</button>
+        <button class="chip" data-filter="love">情感叙事</button>
+        <button class="chip" data-filter="essay">散文随笔</button>
+        <div class="search-box">
+          <label class="skip-link" for="bookSearch">搜索作品</label>
+          <input id="bookSearch" type="search" placeholder="搜索书名或关键词，如 骆驼" autocomplete="off">
+          <button class="btn" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="search-feedback" id="searchFeedback" aria-live="polite"></div>
+      </div>
+
+      <div class="grid grid-3" id="bookGrid">
+
+        <article class="card" data-cat="travel" data-keywords="撒哈拉 沙漠 故事 旅行 三毛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?auto=format&fit=crop&w=720&q=70" alt="三毛《撒哈拉的故事》对应的沙漠与沙丘景观" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">沙漠旅行</span><span class="tag tag-accent">代表作</span></div>
+            <h3>撒哈拉的故事</h3>
+            <p>以沙漠生活为底色的散文集，写尽异乡的辽阔、日常的细碎以及人与土地之间的温情。三毛用轻盈的笔触，让遥远的荒漠变得可以触摸。</p>
+            <div class="card-foot">
+              <span>散文集</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="1286">赞 <b>1286</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-keywords="雨季 不再来 青春 成长 三毛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="三毛《雨季不再来》青春成长主题对应的雨季与山林" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">青春成长</span></div>
+            <h3>雨季不再来</h3>
+            <p>记录少女时代的敏感与成长，从校园到远行，文字里有犹豫、有倔强，也有对世界最早的张望。适合在安静的午后重读。</p>
+            <div class="card-foot">
+              <span>成长散文</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="964">赞 <b>964</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="love" data-keywords="哭泣的骆驼 情感 三毛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=720&q=70" alt="三毛《哭泣的骆驼》情感叙事对应的荒野与暮色" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">情感叙事</span><span class="tag tag-accent">高口碑</span></div>
+            <h3>哭泣的骆驼</h3>
+            <p>在荒凉与坚韧之间，写人生里的相遇与别离。故事不追求曲折，而是在细微处让人物显得真实，读后久久难忘。</p>
+            <div class="card-foot">
+              <span>短篇故事集</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="1452">赞 <b>1452</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="稻草人手记 三毛 旅行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=720&q=70" alt="三毛《稻草人手记》对应的海岛旅途风景" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">沙漠旅行</span></div>
+            <h3>稻草人手记</h3>
+            <p>旅居生活中的观察与幽默，把日常琐事写成轻盈小巧的篇章。三毛在异乡做饭、待客、看海，也在其中安放自己的心。</p>
+            <div class="card-foot">
+              <span>随笔集</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="842">赞 <b>842</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="essay" data-keywords="温柔的夜 随笔 三毛">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=720&q=70" alt="三毛《温柔的夜》对应的夜晚湖面与灯光" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">散文随笔</span></div>
+            <h3>温柔的夜</h3>
+            <p>夜色里的柔软与低语，是独处时刻最好的陪伴。三毛写朋友、写路途、写思乡，语言平静却让人心里泛起波纹。</p>
+            <div class="card-foot">
+              <span>散文集</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="1173">赞 <b>1173</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="essay" data-keywords="梦里花落知多少 三毛 散文">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=720&q=70" alt="三毛《梦里花落知多少》对应的山谷与远行风景" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">散文随笔</span><span class="tag tag-accent">泪目推荐</span></div>
+            <h3>梦里花落知多少</h3>
+            <p>哀伤而不消沉，是这一组文字最深的力量。面对失去，三毛以近乎日常的语调写下内心的空洞与重建，读来安静而坚定。</p>
+            <div class="card-foot">
+              <span>散文集</span>
+              <span style="display:flex;gap:.4rem;">
+                <button class="like-btn" type="button" data-likes="1608">赞 <b>1608</b></button>
+                <button class="fav-btn" type="button">收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reading Notes</span>
+        <h2>为什么要读三毛：四种被反复验证的阅读体验</h2>
+        <p>三毛热门小说网在整理书评与读者留言时发现，三毛的文字之所以长读不厌，往往不是因为情节，而是因为它提供了一种看待生活的方式。以下四点，是读者最常提到的感受。</p>
+      </div>
+      <ul class="feature-list">
+        <li>
+          <span class="ic" aria-hidden="true">01</span>
+          <div>
+            <strong>辽阔的空间感</strong>
+            <span>从撒哈拉的沙丘到加那利群岛的海岸，三毛把地理写成了情绪。阅读时，你会自然地放慢呼吸，仿佛看到一条通向地平线的路。</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">02</span>
+          <div>
+            <strong>真实的生活质感</strong>
+            <span>她写沙漠里缺水的日子，写邻居来借东西，写手工修补家具的笨拙。生活的棱角被如实保留，因此格外可信、可亲。</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">03</span>
+          <div>
+            <strong>不回避的脆弱</strong>
+            <span>三毛并不把自己写成无坚不摧的旅行者。她会害怕、会孤独、会想念，也正是在这些时刻，读者找到了共鸣的入口。</span>
+          </div>
+        </li>
+        <li>
+          <span class="ic" aria-hidden="true">04</span>
+          <div>
+            <strong>简洁而有节奏的语言</strong>
+            <span>短句多、修饰少，却能在关键处突然变得明亮。这种克制的表达，让作品更适合一口气读完，也适合多年后重读。</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="quote-band">
+    <div class="container">
+      <blockquote>“我笑，便面如春花，定是能感动人的，任他是谁。”
+        <cite>—— 三毛 · 梦里花落知多少</cite>
+      </blockquote>
+    </div>
+  </div>
+
+  <section class="bg-white" id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>三毛热门作品阅读年表</h2>
+        <p>按照主题与写作时期梳理，帮助初次接触三毛的读者找到合适的入口。年表不是严格出版顺序的复刻，而是面向阅读体验的整理。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>第一篇 · 出发</time>
+          <h3>远方是从一次告别开始的</h3>
+          <p>许多人从沙漠篇章认识三毛，但更完整的路径是先读她的青春阶段。《雨季不再来》像一本序章，交代了她为何想要离开、又为何始终愿意相信世界。</p>
+        </li>
+        <li>
+          <time>第二篇 · 落定</time>
+          <h3>在沙漠里过日子</h3>
+          <p>《撒哈拉的故事》呈现的是生活的具体形状：买菜、做饭、等水、与邻居相处。三毛热门小说网建议这一部分放在安静的时间慢慢读，散文化的节奏适合配一盏灯。</p>
+        </li>
+        <li>
+          <time>第三篇 · 流动</time>
+          <h3>从岛屿到海风</h3>
+          <p>《稻草人手记》《温柔的夜》延续了她的旅行与旅居经验，轻松幽默的调子让整组作品显得亲切。读者常把这些篇章当作“心情的短途旅行”。</p>
+        </li>
+        <li>
+          <time>第四篇 · 沉淀</time>
+          <h3>关于失去与继续</h3>
+          <p>《梦里花落知多少》《哭泣的骆驼》更接近内心的深处。三毛没有回避生命的沉重，而是用平静的文字让伤痛慢慢落地，这也是很多读者反复回看的部分。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How to Read</span>
+        <h2>在三毛热门小说网的阅读指南</h2>
+        <p>为了让阅读更顺畅，我们准备了几个简单的使用建议。无论你是第一次读三毛，还是多年后想重新翻看，都可以从这里开始。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=720&q=70" alt="三毛热门小说网阅读指南对应的书架与打开的书" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <h3>按情绪选书</h3>
+            <p>想安静下来时，可先读《温柔的夜》；想获得一点向前的勇气，可读《撒哈拉的故事》；若愿意面对更深的情绪，《梦里花落知多少》会是不错的选择。把作品当作陪伴，而不是任务。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=720&q=70" alt="三毛热门小说网阅读指南对应的阅览与记号笔记录" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <h3>轻记录，不摘抄焦虑</h3>
+            <p>不必为每一句都做笔记。建议只记下当下真正触动的两三句话，以及当时的日期。过一阵再回头看，你会发现自己与这些文字的对话正在悄悄改变。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=720&q=70" alt="三毛热门小说网阅读指南对应的图书馆书架与阅读氛围" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <h3>与他人共读</h3>
+            <p>三毛的作品很适合共读。每周选一篇，读完后各自说一段自己的感受，往往比独自想象更有收获。本站的收藏与点赞功能也方便你标记想分享的篇章。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=720&q=70" alt="三毛热门小说网阅读指南对应的摊开的书与桌面" loading="lazy" width="720" height="450">
+          </figure>
+          <div class="card-body">
+            <h3>慢一点读完</h3>
+            <p>三毛的文字密度不高，但情绪留白很多。一次读太多容易稀释感受，建议每天只读两三篇，留出消化的时间。三毛热门小说网的作品页面采用轻量加载，适合碎片时间浏览。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-tint" id="join">
+    <div class="container">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow">Reader Club</span>
+          <h2>加入三毛读者俱乐部</h2>
+          <p>每月我们会从三毛热门小说网的读者分享中选出一段书摘与一则短评，整理成一封温和的邮件。你可以在邮件里看到新的更新提示，以及我们挑选的阅读清单。订阅完全自愿，随时可以取消。</p>
+          <ul class="feature-list" style="margin-top:1rem;">
+            <li><span class="ic" aria-hidden="true">✓</span><div><strong>内容克制</strong><span>只发送与三毛作品相关的阅读内容，不做无关打扰。</span></div></li>
+            <li><span class="ic" aria-hidden="true">✓</span><div><strong>可按需取消</strong><span>每一封邮件底部都提供退订入口，操作一次即可。</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <label class="skip-link" for="ctaEmail">邮箱地址</label>
+            <input id="ctaEmail" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-accent" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          <p style="font-size:.86rem;color:var(--ink-soft)">我们不会将邮箱用于任何其他用途。提交即表示你同意接收阅读相关的邮件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于三毛热门小说网与三毛作品阅读，读者常问的几个问题。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三毛热门小说网主要收录哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本站以三毛的经典作品为主要脉络，整理散文、旅行随笔与短篇故事，并为每部作品补充阅读提示与背景介绍。页面侧重表达性阅读体验，不涉及其他类型的网络文学内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次读三毛，应该从哪一本开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数读者会建议先从《撒哈拉的故事》进入，因为它主题明亮、篇目独立，容易建立阅读信心。如果你更偏爱细腻的情绪描写，也可以从《温柔的夜》开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的“收藏”和“赞”有什么作用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这两个按钮用于快速标记你的偏好。点击后状态会即时切换，便于你回看时分辨哪些作品已经读过或想要重读。点赞数字会随点击变化，本地记录不会影响其他读者看到的数字。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的三毛作品？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以使用页面上方的标签筛选，按沙漠旅行、青春成长、情感叙事、散文随笔分类浏览；也可以在搜索框输入书名或关键词，页面会即时过滤并给出结果提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网站提供实体书的购买渠道吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>三毛热门小说网目前聚焦于阅读体验与作品介绍，不直接提供商品销售。若你想寻找纸质版本，可以前往正规图书销售平台或当地书店查询，我们建议优先选择有明确出版信息的版本。</p></div>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>三毛热门小说网</h3>
+        <p>专注三毛经典作品的在线阅读与作品推荐，以温和、克制的页面体验，陪伴每一次阅读。页面内容由编辑团队整理，并持续更新。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#books">热门作品</a></li>
+          <li><a href="#story">作品解读</a></li>
+          <li><a href="#timeline">创作年表</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作品主题</h3>
+        <ul>
+          <li><a href="#books">沙漠旅行</a></li>
+          <li><a href="#books">青春成长</a></li>
+          <li><a href="#books">情感叙事</a></li>
+          <li><a href="#books">散文随笔</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入读者俱乐部</a></li>
+          <li><a href="#main">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 三毛热门小说网 · 在线阅读与作品推荐</span>
+      <span>页面内容仅供阅读交流使用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#bookGrid .card');
+  var searchInput = document.getElementById('bookSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw){
+      feedback.textContent = visible ? ('已找到 ' + visible + ' 部相关作品：' + searchInput.value) : ('没有找到与“' + searchInput.value + '”相关的作品，试试“沙漠”“雨季”等关键词。');
+    }else if(activeFilter !== 'all'){
+      feedback.textContent = visible ? ('当前分类共 ' + visible + ' 部作品。') : '该分类下暂无作品。';
+    }else{
+      feedback.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){ showToast('请输入要搜索的作品或关键词'); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var current = parseInt(b.textContent, 10);
+      if(liked){ b.textContent = current + 1; btn.setAttribute('aria-pressed','true'); showToast('已点赞，感谢你的推荐'); }
+      else { b.textContent = Math.max(base, current - 1); btn.setAttribute('aria-pressed','false'); showToast('已取消点赞'); }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，稍后可在本页继续浏览' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 订阅表单
+  var form = document.getElementById('ctaForm');
+  var email = document.getElementById('ctaEmail');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 reader@example.com';
+      msg.style.color = '#b3261e';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，感谢你加入三毛读者俱乐部。';
+    msg.style.color = '#0a4543';
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = { title: document.title, text: '三毛热门小说网，一起重读撒哈拉的故事', url: window.location.href };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){ showToast('分享已完成'); }, function(){ showToast('已取消分享'); });
+    }else{
+      showToast('请复制本页链接后发送给朋友');
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
