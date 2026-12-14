@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠悠资塬先锋网_资塬先锋服务平台_悠悠资源整合资讯</title>
+<meta name="description" content="悠悠资塬先锋网是面向大众的资塬整合与先锋服务平台，提供资源对接、项目资讯、先锋人物故事、服务指南与常见问题解答，助力高效整合与协作。">
+<meta name="keywords" content="悠悠资塬先锋网,资塬先锋,资源整合,先锋服务平台,资源对接">
+<link rel="canonical" href="https://www.youyou-ziyuan-xianfeng.example/">
+<meta property="og:title" content="悠悠资塬先锋网_资塬先锋服务平台_悠悠资源整合资讯">
+<meta property="og:description" content="悠悠资塬先锋网聚焦资源整合与先锋服务，提供项目资讯、人物故事、服务指南与问答，助力高效协作。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "悠悠资塬先锋网",
+  "url": "https://www.youyou-ziyuan-xianfeng.example/",
+  "description": "悠悠资塬先锋网是聚焦资源整合与先锋服务的品牌平台，提供项目资讯、先锋人物、服务指南与常见问题解答。",
+  "slogan": "整合有度，先锋有路",
+  "foundingDate": "2019-05-18",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "email": "hello@youyou-xianfeng.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5e64;
+  --brand-2:#14888f;
+  --brand-3:#3fb8a6;
+  --accent:#f2a057;
+  --accent-2:#e07b39;
+  --ink:#122a2e;
+  --ink-2:#3a5459;
+  --muted:#6b878c;
+  --line:#d3e2e2;
+  --bg:#f4f9f8;
+  --bg-2:#e9f3f1;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,94,100,.12);
+  --shadow-sm:0 4px 14px rgba(15,94,100,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0;color:#fff}
+/* 顶部条 */
+.topbar{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#e5f6f4;font-size:.85rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-block:.45rem}
+.topbar span{opacity:.95}
+/* 导航 */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding-block:.7rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);white-space:nowrap;letter-spacing:.5px}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow-sm)}
+.nav-toggle{margin-left:auto;display:none;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer}
+.nav-toggle:hover{background:var(--brand-3);color:#fff;border-color:var(--brand-3)}
+nav.menu{margin-left:auto}
+nav.menu ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.25s}
+nav.menu a:hover,nav.menu a:focus-visible{background:var(--bg-2);color:var(--brand);outline:none}
+nav.menu a.active{background:var(--brand);color:#fff}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 460px at 85% -10%,rgba(63,184,166,.28),transparent 60%),
+  radial-gradient(700px 380px at 0% 110%,rgba(242,160,87,.22),transparent 60%),
+  linear-gradient(160deg,#eef8f6,#f9fdfc 60%,#f3faf8);}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;padding-block:3.4rem}
+.hero .eyebrow{display:inline-block;background:#fff;color:var(--brand-2);border:1px solid var(--line);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;box-shadow:var(--shadow-sm)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(15,94,100,.22)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(15,94,100,.3)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-2);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.hero-stats small{color:var(--muted);font-size:.82rem}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:.9rem;box-shadow:var(--shadow)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{padding:.7rem .5rem .2rem;font-size:.86rem;color:var(--muted)}
+/* 通用区块 */
+section{padding-block:3.2rem}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{margin-top:.3rem}
+.section-head p{color:var(--muted)}
+/* 服务/能力卡片 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--bg-2);color:var(--brand);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem}
+.card h3{margin-bottom:.45rem;color:var(--brand)}
+.card p{font-size:.94rem;margin-bottom:0}
+/* 关于 */
+.about{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.about .facts{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.about .facts div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.88rem;color:var(--ink-2)}
+.about .facts b{color:var(--brand);display:block;font-size:1.05rem}
+/* 资讯筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .32rem .32rem .9rem}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.9rem;background:transparent;color:var(--ink);width:11rem;max-width:52vw}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.38rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand-2)}
+.news-grid{grid-template-columns:repeat(3,1fr)}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.article-card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);background:var(--bg-2);border-radius:999px;padding:.14rem .6rem;margin-bottom:.5rem;width:max-content}
+.article-card h3{font-size:1.03rem;margin-bottom:.4rem}
+.article-card p{font-size:.88rem;color:var(--muted);margin-bottom:.9rem}
+.article-card .foot{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted)}
+.article-card .foot .like{margin-left:auto;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;cursor:pointer;color:var(--ink-2);font-family:inherit;font-size:.8rem;transition:.2s}
+.article-card .foot .like:hover{border-color:var(--brand-3);color:var(--brand)}
+.article-card .foot .like.on{background:#fdeee2;border-color:var(--accent);color:var(--accent-2);font-weight:700}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* 人物 */
+.people{background:linear-gradient(180deg,#eef8f6,#f4f9f8)}
+.people .grid-3{grid-template-columns:repeat(3,1fr)}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow-sm);display:flex;gap:.9rem;align-items:flex-start;transition:.25s}
+.person:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.person img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--bg-2)}
+.person h3{margin:0 0 .15rem;font-size:1.02rem}
+.person .role{color:var(--brand-2);font-size:.8rem;font-weight:600;margin-bottom:.4rem}
+.person p{font-size:.86rem;color:var(--muted);margin:0}
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.95rem;top:.42rem;width:12px;height:12px;border-radius:50%;background:var(--brand-3);border:3px solid var(--bg)}
+.timeline b{color:var(--brand);font-size:.9rem}
+.timeline p{margin:.2rem 0 0;font-size:.92rem}
+/* FAQ */
+.faq{max-width:52rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin-bottom:.7rem;transition:.2s}
+.faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.3rem;line-height:1;transition:.2s}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding-bottom:.9rem;font-size:.93rem;margin:0;color:var(--muted)}
+/* 联系/CTA */
+.cta{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#eafaf7}
+.cta .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#cdeeea}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{background:var(--accent);color:#3a1f08}
+.cta .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-line:hover{background:rgba(255,255,255,.14);color:#fff}
+.info-list{list-style:none;padding:0;margin:0;font-size:.92rem;display:grid;gap:.5rem}
+.info-list li{display:flex;gap:.6rem}
+.info-list span:first-child{color:var(--accent);font-weight:700}
+/* 页脚 */
+footer.site{background:#0c2c30;color:#a9c9c7;padding-block:2.8rem 1.4rem;font-size:.9rem}
+footer.site h3{color:#eafaf7;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b9d8d5}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid p{color:#8fb5b2;font-size:.86rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.86rem}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7ea6a3;font-size:.8rem}
+/* 回到顶部 */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+/* toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0c2c30;color:#eafaf7;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.35s;z-index:300;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 焦点可见 */
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid rgba(63,184,166,.55);outline-offset:2px;border-radius:6px}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{order:-1;max-width:520px}
+  .about .wrap{grid-template-columns:1fr}
+  .grid-3,.news-grid,.people .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta .wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.15rem}
+  nav.menu a{padding:.7rem .9rem;border-radius:10px}
+  .hero .wrap{padding-block:2.2rem}
+  .hero-stats{gap:1.1rem}
+  .grid-3,.grid-2,.news-grid,.people .grid-3{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{width:100%;max-width:none}
+  .about .facts{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding-block:2.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>悠悠资塬先锋网 · 资源整合与先锋服务的公开平台</span>
+    <span>服务时间 09:00–21:00 · 全国协作网络</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="悠悠资塬先锋网首页">
+      <span class="mark" aria-hidden="true">悠</span>悠悠资塬先锋网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteMenu">菜单 ☰</button>
+    <nav class="menu" id="siteMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#services">先锋服务</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#news">资源资讯</a></li>
+        <li><a href="#people">先锋人物</a></li>
+        <li><a href="#guide">服务指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">资塬先锋 · 让资源流动更有秩序</span>
+        <h1 id="heroTitle">悠悠资塬先锋网：把分散的资源，整成可协作的力量</h1>
+        <p class="lead">悠悠资塬先锋网是一个专注资源整合与先锋服务的品牌网站。我们把项目资讯、对接路径、人物经验与操作指南放在同一处，帮助创业团队、社区组织与中小机构更快找到可用的资源，也让每一次协作都有清晰的规则与可查的记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看最新资源资讯 →</a>
+          <a class="btn btn-ghost" href="#guide">了解服务指南</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><b>1,860+</b><small>已登记合作资源</small></div>
+          <div><b>240+</b><small>先锋服务案例</small></div>
+          <div><b>96%</b><small>需求反馈响应率</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="悠悠资塬先锋网团队在协作空间内整理资源对接方案" width="900" height="675" loading="eager">
+        <figcaption class="cap">资源对接工作现场：先梳理需求，再匹配路径。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Xianfeng Services</span>
+        <h2 id="servicesTitle">先锋服务：从需求梳理到资源落地</h2>
+        <p>悠悠资塬先锋网把服务拆成可以独立承接的模块，任何一项都可以单独发起，也可以组合成完整的资源协作方案。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>资源盘点与建档</h3>
+          <p>把团队已有的人、物、渠道与信息梳理成可读清单，标注可用条件、时间窗口与对接人，让资源从“大概有”变成“随时可调”。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>需求匹配与对接</h3>
+          <p>围绕具体目标做双向匹配，先确认边界，再安排沟通。每一次对接都留有要点记录，避免反复确认消耗协作热情。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>项目陪跑与复盘</h3>
+          <p>在关键节点提供节奏建议与风险提示，项目结束后输出复盘清单，把一次性合作沉淀成可以复用的方法。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>先锋内容策划</h3>
+          <p>把资源故事整理成对外可读的资讯与案例，用于品牌展示、社群传播与对外说明，减少反复解释的成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>协作规则设计</h3>
+          <p>针对多方参与的场景，约定分工、节奏与退出机制，让协作关系在开始时就具备可执行的边界。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">★</div>
+          <h3>先锋人物访谈</h3>
+          <p>记录长期在一线做资源整合的实践者，用真实经验回答“资源从哪里来、怎么用、何时该停”的问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div>
+        <div class="section-head">
+          <span class="kicker">About Us</span>
+          <h2 id="aboutTitle">关于悠悠资塬先锋网</h2>
+        </div>
+        <p>悠悠资塬先锋网起步于一次小型的资源互助尝试：几位来自不同领域的实践者发现，很多资源并不是不存在，而是散落在信息断层里。于是我们以“整理”为起点，逐步搭建起一个面向公众的资源整合与先锋服务网站。</p>
+        <p>我们不承诺结果，也不夸大资源数量。我们更愿意把方法讲清楚：先定义问题，再列出可用条件，最后才讨论对接。网站上的资讯、人物与指南都围绕这一顺序展开，方便读者按自己的阶段取用。</p>
+        <div class="facts">
+          <div><b>2019 年</b>品牌起步，从资源互助小组开始</div>
+          <div><b>32 个</b>城市协作节点持续更新</div>
+          <div><b>6 类</b>先锋服务模块可自由组合</div>
+          <div><b>公开可查</b>对接要点与复盘清单</div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="悠悠资塬先锋网成员围桌讨论资源整合清单" width="900" height="619" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Resource News</span>
+        <h2 id="newsTitle">资源资讯：正在发生的整合动态</h2>
+        <p>按主题筛选，或用关键词搜索。资讯内容聚焦资源整合、先锋服务与协作方法，帮助你判断下一步该做什么。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="对接" type="button">对接</button>
+        <button class="chip" data-cat="方法" type="button">方法</button>
+        <button class="chip" data-cat="案例" type="button">案例</button>
+        <button class="chip" data-cat="社区" type="button">社区</button>
+        <div class="search-box">
+          <input id="newsSearch" type="search" placeholder="搜索资源资讯…" aria-label="搜索资源资讯">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid news-grid" id="newsGrid">
+        <article class="article-card" data-cat="对接" data-title="跨城资源对接 冬季协作窗口 安排">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="跨城资源对接会议现场的资料与笔记本" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">对接</span>
+            <h3>跨城资源对接窗口开启：先把条件说清楚</h3>
+            <p>本轮对接以中小团队为主，重点在于明确可用时段与交付边界，减少无效沟通。</p>
+            <div class="foot"><span>2026-11-28</span><button class="like" type="button" aria-pressed="false">♡ 128</button></div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="方法" data-title="资源盘点 四步法 清单 笔记">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=640&q=70" alt="写在纸上的资源盘点清单与标记笔" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">方法</span>
+            <h3>资源盘点四步法：让清单真正能被调用</h3>
+            <p>从“我有哪些”转向“何时可用”，四步法把资源从模糊印象变成可执行条目。</p>
+            <div class="foot"><span>2026-11-21</span><button class="like" type="button" aria-pressed="false">♡ 96</button></div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="案例" data-title="社区 咖啡角 资源互助 案例">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=640&q=70" alt="社区咖啡角中人们交流资源互助案例的场景" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">案例</span>
+            <h3>一个社区咖啡角的资源互助实验</h3>
+            <p>从共享设备到轮值管理，小型社区如何用最低成本维持长期协作。</p>
+            <div class="foot"><span>2026-11-14</span><button class="like" type="button" aria-pressed="false">♡ 154</button></div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="社区" data-title="协作节点 城市 更新 名单">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=640&q=70" alt="城市协作节点办公空间内的共享区域" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">社区</span>
+            <h3>协作节点更新：新增三处共享空间</h3>
+            <p>面向小型团队开放预约，优先支持有明确对接需求的资源协作项目。</p>
+            <div class="foot"><span>2026-11-06</span><button class="like" type="button" aria-pressed="false">♡ 71</button></div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="方法" data-title="多方协作 规则 边界 退出机制">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=640&q=70" alt="多方协作会议中讨论规则与边界的场景" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">方法</span>
+            <h3>多方协作的边界感：规则写在前面的价值</h3>
+            <p>把分工、节奏与退出机制写清楚，协作才能从热情驱动转为结构驱动。</p>
+            <div class="foot"><span>2026-10-30</span><button class="like" type="button" aria-pressed="false">♡ 113</button></div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="对接" data-title="资源对接 准备工作 提问 清单">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=640&q=70" alt="团队在讨论资源对接前的准备问题清单" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="tag">对接</span>
+            <h3>对接前的六个问题：先问自己再问对方</h3>
+            <p>准备得越具体，对接越省时间。六个问题帮助你在沟通前完成自我校准。</p>
+            <div class="foot"><span>2026-10-23</span><button class="like" type="button" aria-pressed="false">♡ 87</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的资讯，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="people" class="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Xianfeng People</span>
+        <h2 id="peopleTitle">先锋人物：在一线做整合的人</h2>
+        <p>他们的共同点不是资源多，而是愿意把资源讲清楚、把过程记录下来。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="资源整合实践者林澜的个人肖像" width="160" height="160" loading="lazy">
+          <div>
+            <h3>林澜</h3>
+            <div class="role">城市协作节点发起人</div>
+            <p>用三年时间把一处闲置空间变成稳定运转的共享协作点，擅长把松散关系整理成可执行的分工。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="先锋服务顾问陈亦简的个人肖像" width="160" height="160" loading="lazy">
+          <div>
+            <h3>陈亦简</h3>
+            <div class="role">资源对接顾问</div>
+            <p>长期参与中小团队的需求梳理，习惯先画条件表再谈合作，主张“对接不是撮合，而是降低误解”。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=70" alt="社区资源记录者周雨的个人肖像" width="160" height="160" loading="lazy">
+          <div>
+            <h3>周雨</h3>
+            <div class="role">社区资源记录者</div>
+            <p>专注把社区协作过程写成可读文本，让后来者少走弯路，也让人与人之间的信任有据可循。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">服务指南：四步完成一次有效对接</h2>
+        <p>悠悠资塬先锋网建议按顺序推进，每一步都可以停下来重新评估，不必勉强进入下一步。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li><b>第一步 · 明确目标</b><p>写下一句话目标：要解决什么问题、希望何时看到进展。目标越具体，后续筛选越省力。</p></li>
+          <li><b>第二步 · 盘点条件</b><p>列出已有资源与缺口，标注可用时间与限制。盘点不是罗列，而是判断哪些资源真的能被调用。</p></li>
+          <li><b>第三步 · 发起对接</b><p>通过站内渠道提交需求摘要，说明背景、目标与边界。我们会在两个工作日内给出初步反馈。</p></li>
+          <li><b>第四步 · 复盘沉淀</b><p>对接结束后记录有效做法与失败原因，形成可复用条目，下一次协作会更快。</p></li>
+        </ol>
+        <div class="card" style="background:linear-gradient(150deg,#fff,#eef8f6)">
+          <h3>对接前自查清单</h3>
+          <ul>
+            <li>目标是否可以一句话说清楚？</li>
+            <li>现有资源中，哪些是确定可用的？</li>
+            <li>希望的对接时间窗口有多长？</li>
+            <li>如果对接不成功，是否有备选路径？</li>
+            <li>是否愿意在结束后提供一段复盘？</li>
+          </ul>
+          <p style="margin-bottom:0;color:var(--muted);font-size:.9rem">清单不必一次填满，但建议在正式沟通前完成至少四项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于悠悠资塬先锋网的常见疑问，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>悠悠资塬先锋网主要提供什么服务？</summary>
+          <p>提供资源盘点、需求匹配、项目陪跑、内容策划、协作规则设计与人物访谈六类先锋服务，可按需组合。</p>
+        </details>
+        <details>
+          <summary>提交需求后多久会有反馈？</summary>
+          <p>一般在两个工作日内给出初步反馈。若需求描述较模糊，我们会先联系你补充条件，再进入匹配环节。</p>
+        </details>
+        <details>
+          <summary>个人可以发起资源对接吗？</summary>
+          <p>可以。个人、团队与机构都可以发起，只需说明目标、可用条件与时间窗口，我们会按实际情况评估。</p>
+        </details>
+        <details>
+          <summary>网站上的资讯和人物内容如何产生？</summary>
+          <p>来源于日常对接记录、社区协作实践与一线访谈，经整理后发布，重点呈现方法而非结论。</p>
+        </details>
+        <details>
+          <summary>是否收取费用？</summary>
+          <p>公开资讯与指南免费阅读。部分深度服务按项目说明费用与范围，开始前会明确告知。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="cta" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div>
+        <h2 id="contactTitle">让下一份资源，被用在对的地方</h2>
+        <p>把你的目标与条件写下来，悠悠资塬先锋网会据此给出可行的对接建议。无论规模大小，清晰的描述都是好的开始。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览资源资讯</a>
+          <button class="btn btn-line" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <ul class="info-list">
+        <li><span>邮件</span><span>hello@youyou-xianfeng.example</span></li>
+        <li><span>服务</span><span>周一至周六 09:00–21:00</span></li>
+        <li><span>地址</span><span>城市协作节点 · 预约制</span></li>
+        <li><span>回复</span><span>两个工作日内给出初步反馈</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>悠悠资塬先锋网</h3>
+        <p>专注资源整合与先锋服务的公开平台，让分散的资源形成可协作的力量。整合有度，先锋有路。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">先锋服务</a></li>
+          <li><a href="#guide">服务指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#news">资源资讯</a></li>
+          <li><a href="#people">先锋人物</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">对接咨询</a></li>
+          <li>hello@youyou-xianfeng.example</li>
+          <li>09:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 悠悠资塬先锋网 · 保留所有权利</span>
+      <span>本站内容用于资源整合与先锋服务实践交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteMenu = document.getElementById('siteMenu');
+  if(navToggle && siteMenu){
+    navToggle.addEventListener('click', function(){
+      var open = siteMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteMenu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        siteMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞状态与数字变化 */
+  var likes = document.querySelectorAll('.article-card .like');
+  likes.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var text = btn.textContent.replace('♡','').replace('♥','').trim();
+      var num = parseInt(text, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        btn.textContent = '♡ ' + (num - 1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        btn.textContent = '♥ ' + (num + 1);
+        showToast('已记录你的点赞');
+      }
+    });
+  });
+
+  /* 资讯筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .article-card');
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '') + (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
+      var text = (title + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentCat === 'all') || (cat === currentCat);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    if(kw){ showToast('已筛选包含“' + kw + '”的资讯'); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 复制本页链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('本页链接已复制'); };
+      var fail = function(){ showToast('复制未成功，请手动复制地址栏链接'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url, done, fail);
+        });
+      }else{
+        fallbackCopy(url, done, fail);
+      }
+    });
+  }
+  function fallbackCopy(text, done, fail){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if(ok){ done(); } else { fail(); }
+    }catch(err){
+      fail();
+    }
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = document.querySelectorAll('nav.menu a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href');
+    if(id && id.charAt(0) === '#'){
+      var el = document.querySelector(id);
+      if(el){ sections.push({link:a, el:el}); }
+    }
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          sections.forEach(function(s){
+            s.link.classList.toggle('active', s.el === entry.target);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s.el); });
+  }
+})();
+</script>
+</body>
+</html>
